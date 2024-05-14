@@ -1,0 +1,1 @@
+Per la struttura del file dati JSON fornito, possiamo identificare i seguenti campi principali:
