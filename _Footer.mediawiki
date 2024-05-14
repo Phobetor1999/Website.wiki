@@ -1,2 +1,16 @@
-Per la struttura del file dati JSON fornito, possiamo identificare i seguenti campi principali:
+= Benvenuti nella Wiki =
+
+Benvenuti nella nostra Wiki su GitHub! Qui troverete informazioni dettagliate su vari argomenti.
+
+== Contenuti Principali ==
+- [[Pagina_Struttura_JSON|Struttura del File JSON]]: Questa pagina descrive la struttura del file JSON utilizzato nel nostro progetto.
+
+== Ulteriori Risorse ==
+- [https://github.com/username/repository/wiki/Pagina_Struttura_JSON Pagina_Struttura_JSON]: Visita la pagina dedicata alla struttura del file JSON per maggiori dettagli.
+
+== Come Contribuire ==
+Se desideri contribuire alla nostra Wiki, assicurati di aver letto la nostra [[Guida_Al_Contributo|guida al contributo]] per informazioni su come iniziare.
+
+== Contatti ==
+Per qualsiasi domanda o commento, non esitare a contattarci tramite la nostra pagina di [[Contatti|contatto]].
 
