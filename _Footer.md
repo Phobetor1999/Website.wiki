@@ -1,0 +1,42 @@
+Per la struttura del file dati JSON fornito, possiamo identificare i seguenti campi principali:
+
+- **data**: È un array che contiene diverse voci di canali live.
+  - **type**: Tipo di dati, che è "live_channels".
+  - **id**: ID del canale.
+    - **numerical_id**: ID numerico del canale.
+  - **title**: Titolo del canale.
+  - **channel_number**: Numero del canale.
+  - **content_aggregator_id**: ID dell'aggregatore di contenuti.
+  - **classification**: Informazioni sulla classificazione del canale.
+    - **type**: Tipo di classificazione.
+      - **id**: ID della classificazione.
+      - **numerical_id**: ID numerico della classificazione.
+      - **name**: Nome della classificazione.
+      - **age**: Età raccomandata.
+      - **adult**: Indicatore se il contenuto è per adulti.
+      - **description**: Descrizione della classificazione.
+      - **default**: Indica se è la classificazione predefinita.
+  - **images**: Informazioni sulle immagini del canale.
+    - **artwork**: URL dell'artwork del canale.
+    - **artwork_webp**: URL dell'artwork in formato WebP.
+    - **artwork_negative**: URL dell'artwork negativo del canale.
+    - **artwork_negative_webp**: URL dell'artwork negativo in formato WebP.
+    - **has_sponsored_snapshot**: Indicatore se ha uno snapshot sponsorizzato.
+    - **snapshot**: URL dello snapshot del canale.
+    - **snapshot_webp**: URL dello snapshot in formato WebP.
+  - **labels**: Etichette del canale.
+  - **tags**: Array di tag associati al canale.
+  - **languages**: Array di lingue del canale.
+  - **live_programs**: Elenco dei programmi live del canale.
+    - **type**: Tipo di programma live.
+      - **numerical_id**: ID numerico del programma live.
+      - **id**: ID del programma live.
+      - **title**: Titolo del programma live.
+      - **subtitle**: Sottotitolo del programma live.
+      - **description**: Descrizione del programma live.
+      - **is_live**: Indicatore se il programma è attualmente in onda.
+      - **starts_at**: Data e ora di inizio del programma.
+      - **ends_at**: Data e ora di fine del programma.
+      - **images**: Informazioni sulle immagini del programma live.
+        - **snapshot**: URL dello snapshot del programma.
+        - **snapshot_webp**: URL dello snapshot del programma in formato WebP.
