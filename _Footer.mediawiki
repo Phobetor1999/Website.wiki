@@ -1,9 +1,9 @@
-= Benvenuti nella Wiki =
+= WELCOME =
 
 Benvenuti nella nostra Wiki su GitHub! Qui troverete informazioni dettagliate su vari argomenti.
 
 == Contenuti Principali ==
-- [[Pagina_Struttura_JSON|Struttura del File JSON]]: Questa pagina descrive la struttura del file JSON utilizzato nel nostro progetto.
+- [[RAKUTEN-TV-‐-EPG-JSON-Structure|Struttura del File JSON]]: Questa pagina descrive la struttura del file JSON utilizzato nel nostro progetto.
 
 == Ulteriori Risorse ==
 - [https://github.com/username/repository/wiki/Pagina_Struttura_JSON Pagina_Struttura_JSON]: Visita la pagina dedicata alla struttura del file JSON per maggiori dettagli.
