@@ -5,7 +5,9 @@ Welcome to the Website wiki!
 Welcome to our Wiki on GitHub! Here you will find detailed information on various topics.
 
 == Main Contents ==
-- [[RAKUTEN-TV-‐-EPG-JSON-Structure|RAKUTEN TV ‐ EPG JSON Structure]: Questa pagina descrive la struttura del file JSON utilizzato nel nostro progetto.
+- [[ARTIFICIAL-INTELLIGENGE]]|Artificial intelligenge] 
+- [[WEB-TV]]|Web TV]
+- [[RAKUTEN-TV-‐-EPG-JSON-Structure]|RAKUTEN TV ‐ EPG JSON Structure]: Questa pagina descrive la struttura del file JSON utilizzato nel nostro progetto.
 
 == Additional Resources ==
 - [https://github.com/username/repository/wiki/Pagina_Struttura_JSON Pagina_Struttura_JSON]: Visita la pagina dedicata alla struttura del file JSON per maggiori dettagli.
