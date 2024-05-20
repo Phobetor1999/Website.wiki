@@ -1,49 +1,49 @@
-# Classe BaseComponent
-La classe BaseComponent rappresenta un componente base per ulteriori componenti GUI. Essa è progettata per essere estesa da altre classi che implementano componenti più specifici. I punti chiave della classe BaseComponent includono:
+# INTRODUCTION:
+The **BaseComponent** class represents a base component for additional GUI components. It is designed to be extended by other classes that implement more specific components. Key points of the BaseComponent class include:
 
-## Proprietà Principali:
-* **container:** Elemento HTML container del componente.**
+## 1. Main properties:
+* **container:** The component's container HTML element.
 
-* **properties:** Proprietà del componente.
+* **properties:** Component properties.
 
-* **htmlSegment:** Segmento HTML del componente.
+* **htmlSegment:** HTML segment of the component.
 
-* **cssStyles:** Stili CSS interni del componente.
+* **cssStyles:** Internal CSS styles of the component.
 
-* **cssFileUrl:** URL del file CSS esterno del componente.
+* **cssFileUrl:** URL of the component's external CSS file.
 
-* **scriptUrls:** URL degli script esterni caricati dal componente.
+* **scriptUrls:** URL of external scripts loaded by the component.
 
-* **childComponentsCollection:** Collezione dei componenti figli.
-
-
-## Metodi Principali:
-* **constructor**(properties = {}, cssFileUrl = null): Inizializza le proprietà del componente.
-
-* **initialize()**: Metodo placeholder da sovrascrivere per aggiungere logica di inizializzazione.
-
-* **addEventListeners**(container): Metodo placeholder da sovrascrivere per aggiungere listener di eventi.
-
-* **loadCss**(url): Carica un file CSS esterno.
-
-* **loadScript**(url): Carica uno script esterno.
-
-* **addChildComponent**(childComponent): Aggiunge un componente figlio.
-
-* **removeChildComponent**(childComponent): Rimuove un componente figlio e chiama il suo metodo dispose.
-
-* **render**(parentId): Renderizza il componente nel contenitore HTML specificato.
-
-* **dispose**(): Rimuove il componente dal DOM e pulisce le risorse associate.
+* **childComponentsCollection:** Collection of child components.
 
 
-## Funzionalità di BaseComponent
-* **Inizializzazione:** initialize è chiamato all'inizio del metodo render per permettere la configurazione specifica del componente.
+## 2. Main Methods:
+* **constructor**(properties = {}, cssFileUrl = null): Initialize the component properties.
 
-* **Caricamento CSS e Script:** loadCss e loadScript gestiscono rispettivamente il caricamento di file CSS e script esterni, utilizzando Promises per gestire il completamento delle operazioni.
+* **initialize()**: Placeholder method to override to add initialization logic.
 
-* **Gestione dei Componenti Figli:** I metodi addChildComponent e removeChildComponent gestiscono l'aggiunta e la rimozione di componenti figli.
+* **addEventListeners**(container): Placeholder method to override to add event listeners.
 
-* **Rendering:** render gestisce la logica di rendering del componente, incluso il caricamento di stili CSS, l'aggiunta al DOM e la configurazione degli eventi.
+* **loadCss**(url): Upload an external CSS file.
 
-* **Pulizia:** dispose rimuove il componente e le risorse associate dal DOM, inclusi gli stili CSS e gli script.
+* **loadScript**(url): Load an external script.
+
+* **addChildComponent**(childComponent): Adds a child component.
+
+* **removeChildComponent**(childComponent): Removes a child component and calls its dispose method.
+
+* **render**(parentId): Render the component in the specified HTML container.
+
+* **dispose**(): Removes the component from the DOM and cleans up associated resources.
+
+
+## FUNCTIONALITIES
+* **Initialization:** initialize is called at the beginning of the render method to allow component-specific configuration.
+
+* **Loading CSS and Scripts:** loadCss and loadScript handle the loading of CSS files and external scripts respectively, using Promises to manage the completion of operations.
+
+* **Child Component Management:** The addChildComponent and removeChildComponent methods handle adding and removing child components.
+
+* **Rendering:** render handles the component's rendering logic, including loading CSS styles, adding them to the DOM, and configuring events.
+
+* **Cleaning:** dispose removes the component and associated resources from the DOM, including CSS styles and scripts.
