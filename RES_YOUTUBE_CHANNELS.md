@@ -1,0 +1,6 @@
+   - [LevelUpTuts](https://www.youtube.com/user/LevelUpTuts)
+   - [Traversy Media](https://www.youtube.com/user/TechGuyWeb)
+   - [Freecodecamp](https://www.youtube.com/channel/UC8butISFwT-Wl7EV0hUK0BQ)
+   - [Programming with Mosh](https://www.youtube.com/watch?v=8JJ101D3knE&ab_channel=ProgrammingwithMosh)
+   - [Florin Pop](https://www.youtube.com/channel/UCeU-1X402kT-JlLdAitxSMA)
+   - [Ben Awad](https://www.youtube.com/user/99baddawg)
