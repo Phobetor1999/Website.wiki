@@ -1,6 +1,6 @@
 _______________________________________________________________________________________________________________________________
 
-## Useful free and paid resources for Web Developers
+## Useful free resources for Web Developers
 
    - [ONLINE RESOURCES](https://github.com/Phobetor1999/Website/wiki/RES_ONLINE_RESOURCES)
    - [YOUTUBE CHANNELS](https://github.com/Phobetor1999/Website/wiki/RES_YOUTUBE_CHANNELS)
