@@ -6,7 +6,7 @@
     - [RELEASED](https://github.com/Phobetor1999/Website/wiki/RELEASED)
   - [DOCUMENTATION]
     - [REQUIREMENTS](https://github.com/Phobetor1999/Website/wiki/REQUIREMENTS)
-    - [SYS CONFIGURATION](https://github.com/Phobetor1999/Website/wiki/SYS CONFIGURATION)
+    - [SYS CONFIGURATION](https://github.com/Phobetor1999/Website/wiki/SYS_CONFIGURATION)
     - [WEBSITE STRUCTURE](https://github.com/Phobetor1999/Website/wiki/WEBSITE_STRUCTURE)
       - [WEBSITE PAGES](https://github.com/Phobetor1999/Website/wiki/WEBSITE_PAGES)
     - [WEBSITE FRAMEWORK](https://github.com/Phobetor1999/Website/wiki/WEBSITE_FRAMEWORK)
