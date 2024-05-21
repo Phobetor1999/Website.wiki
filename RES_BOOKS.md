@@ -1,0 +1,2 @@
+   - [Front-End Developer Handbook](https://frontendmasters.com/books/front-end-handbook/2018/)
+   - [MDN](https://developer.mozilla.org/en-US/docs/Learn) (Web Docs, but MDN is like web development bible)
