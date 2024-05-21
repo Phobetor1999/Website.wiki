@@ -1,0 +1,6 @@
+   - [Dev.to](https://dev.to/)
+   - [CSS Tricks](https://css-tricks.com/)
+   - [Smashing Magazine](https://www.smashingmagazine.com/)
+   - [Medium](https://medium.com/)
+   - [Hashnode](https://hashnode.com/)
+   - [Hackernoon](https://hackernoon.com/)
