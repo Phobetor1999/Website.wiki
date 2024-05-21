@@ -1,0 +1,2 @@
+   - [JavaScript 30 by Wes Bos](https://javascript30.com/)
+   - [JavaScript.info](https://javascript.info/)
