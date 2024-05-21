@@ -1,0 +1,5 @@
+   - [Front end happy hour](https://frontendhappyhour.com/)
+   - [SyntaxFM](https://syntax.fm/)
+   - [JavaScript Jabber](https://devchat.tv/podcasts/js-jabber/)
+   - [Developer Tea](https://spec.fm/podcasts/developer-tea)
+   - [Toolsday](https://spec.fm/podcasts/toolsday)
