@@ -44,7 +44,7 @@ Electronic programming guides (EPGs) and interactive programming guides (IPGs) a
 # EPG JSON STRUCTURES:
 1. [Rai]()
 2. [Mediaset]()
-3. [Rakuten tv](https://github.com/Phobetor1999/Website/wiki/web_tv-%7C-RAKUTEN_TV_EPG_JSON_STRUCTURE) Questa pagina descrive la struttura del file JSON utilizzato nel nostro progetto.)
+3. [Rakuten tv](https://github.com/Phobetor1999/Website/wiki/RAKUTEN_TV_EPG_JSON_STRUCTURE) Questa pagina descrive la struttura del file JSON utilizzato nel nostro progetto.)
 
 # ELECTORNIC PROGRAM GUIDE IMPLEMENTATION:
 [EPG](https://github.com/Phobetor1999/Website/wiki/web_tv/epg/EPG_MAIN)
