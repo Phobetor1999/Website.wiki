@@ -7,8 +7,7 @@ Welcome to our Wiki on GitHub! Here you will find detailed information on the de
 * [Web TV](https://github.com/Phobetor1999/Website/wiki/WEB-TV)
 
 
-# Additional Resources 
-- [https://github.com/username/repository/wiki/Pagina_Struttura_JSON Pagina_Struttura_JSON]: Visita la pagina dedicata alla struttura del file JSON per maggiori dettagli.
+# [Additional Resources](https://github.com/Phobetor1999/Website/wiki/ADDITIONAL_RESOURCES)
 
 # How to Contribute
 If you would like to contribute to our Wiki, make sure you have read our [[Contribution_Guide|contribution guide]] for information on how to get started.
