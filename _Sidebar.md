@@ -13,6 +13,12 @@
       - [FRAMEWORK](https://github.com/Phobetor1999/Website/wiki/WEBSITE_FRAMEWORK)
       - [GRAPHICS](https://github.com/Phobetor1999/Website/wiki/WEBSITE_GRAPHICS)
   - ADDITIONAL RESOURCES
-      - [ONLINE RESOURCES](https://github.com/Phobetor1999/Website/wiki/ONLINE_RESOURCES)
+      - [ONLINE RESOURCES](https://github.com/Phobetor1999/Website/wiki/RES_ONLINE_RESOURCES)
+      - [YOUTUBE CHANNELS](https://github.com/Phobetor1999/Website/wiki/RES_YOUTUBE_CHANNELS)
+      - [BOOTCAMPS](https://github.com/Phobetor1999/Website/wiki/RES_BOOTCAMPS)
+      - [BOOKS](https://github.com/Phobetor1999/Website/wiki/RES_BOOKS)
+      - [PODCASTS](https://github.com/Phobetor1999/Website/wiki/RES_PODCASTS)
+      - [AWESOME ARTICLES](https://github.com/Phobetor1999/Website/wiki/RES_AWSOME_ARTICLES)
+
 
 <!-- Aggiungi qui altri collegamenti alle pagine della wiki -->
