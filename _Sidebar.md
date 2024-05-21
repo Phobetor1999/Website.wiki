@@ -1,3 +1,2 @@
-* [[Pagina_Principale|Pagina Principale]]
-* [[Pagina_Struttura_JSON|Struttura del File JSON]]
+[HOME](https://github.com/Phobetor1999/Website/wiki)
 <!-- Aggiungi qui altri collegamenti alle pagine della wiki -->
