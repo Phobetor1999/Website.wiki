@@ -12,7 +12,7 @@
       - [STRUCTURE](https://github.com/Phobetor1999/Website/wiki/WEBSITE_STRUCTURE)
       - [FRAMEWORK](https://github.com/Phobetor1999/Website/wiki/WEBSITE_FRAMEWORK)
       - [GRAPHICS](https://github.com/Phobetor1999/Website/wiki/WEBSITE_GRAPHICS)
-      - [WEB TV](https://github.com/Phobetor1999/Website/wiki/WEBSITE_GRAPHICS)
+      - [WEB TV](https://github.com/Phobetor1999/Website/wiki/WEB_TV)
         - [EPG - RAI](https://github.com/Phobetor1999/Website/wiki/RAI_EPG_JSON_STRUCTURE)
         - [EPG - MEDIASET](https://github.com/Phobetor1999/Website/wiki/MEDIASET_EPG_JSON_STRUCTURE)
         - [EPG - RAKUTEN TV](https://github.com/Phobetor1999/Website/wiki/RAKUTEN_TV_EPG_JSON_STRUCTURE)
