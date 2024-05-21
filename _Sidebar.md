@@ -2,7 +2,7 @@
 
   - TASKS
     - [TO DO](https://github.com/Phobetor1999/Website/wiki/TODO_PLANNED)
-    - [WORKING ON](https://github.com/Phobetor1999/Website/wiki/WORKING_ON)
+    - [WORK IN PROGRESS](https://github.com/Phobetor1999/Website/wiki/WORKING_ON)
     - [RELEASED](https://github.com/Phobetor1999/Website/wiki/RELEASED)
   - DOCUMENTATION
     - [REQUIREMENTS](https://github.com/Phobetor1999/Website/wiki/REQUIREMENTS)
