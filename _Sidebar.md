@@ -13,5 +13,6 @@
       - [FRAMEWORK](https://github.com/Phobetor1999/Website/wiki/WEBSITE_FRAMEWORK)
       - [GRAPHICS](https://github.com/Phobetor1999/Website/wiki/WEBSITE_GRAPHICS)
   - ADDITIONAL RESOURCES
+      - [ONLINE RESOURCES](https://github.com/Phobetor1999/Website/wiki/ONLINE_RESOURCES)
 
 <!-- Aggiungi qui altri collegamenti alle pagine della wiki -->
