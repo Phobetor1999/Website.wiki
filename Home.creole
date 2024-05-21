@@ -1,6 +1,6 @@
 = WELCOME =
 
-Welcome to our Wiki on GitHub! Here you will find detailed information on the development of this website and further knowledge on the hereby topics  covered.
+Welcome to our Wiki on GitHub! Here you will find detailed information on the development of this website and further knowledge on the hereby covered topics.
 
 == Main Contents ==
 * Artificial intelligenge: bla bla bla...
