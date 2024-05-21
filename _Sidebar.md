@@ -12,7 +12,7 @@
       - [STRUCTURE](https://github.com/Phobetor1999/Website/wiki/WEBSITE_STRUCTURE)
       - [FRAMEWORK](https://github.com/Phobetor1999/Website/wiki/WEBSITE_FRAMEWORK)
       - [GRAPHICS](https://github.com/Phobetor1999/Website/wiki/WEBSITE_GRAPHICS)
-  - ADDITIONAL RESOURCES
+  - [ADDITIONAL RESOURCES](https://github.com/Phobetor1999/Website/wiki/ADDITIONAL_RESOURCES)
       - [ONLINE RESOURCES](https://github.com/Phobetor1999/Website/wiki/RES_ONLINE_RESOURCES)
       - [YOUTUBE CHANNELS](https://github.com/Phobetor1999/Website/wiki/RES_YOUTUBE_CHANNELS)
       - [BOOTCAMPS](https://github.com/Phobetor1999/Website/wiki/RES_BOOTCAMPS)
