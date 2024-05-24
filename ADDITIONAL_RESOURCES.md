@@ -1,4 +1,6 @@
 _______________________________________________________________________________________________________________________________
+## Useful free resources for AI models developers
+   - [TENSORFLOW-JS](https://github.com/tensorflow/tfjs)
 
 ## Useful free resources for Web Developers
 
