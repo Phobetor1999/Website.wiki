@@ -1,7 +1,7 @@
 _______________________________________________________________________________________________________________________________
 ## Useful free resources for AI models developers
    - [TENSORFLOW-JS](https://github.com/tensorflow/tfjs)
-   - [PLAYLIST VIDEO. GOOGLE - TENSORFLOW-JS](https://www.youtube.com/playlist?list=PLOU2XLYxmsILr3HQpqjLAUkIPa5EaZiui)
+   - [PLAYLIST VIDEO. GOOGLE - Machine Learning for Web Developers (Web ML)](https://www.youtube.com/playlist?list=PLOU2XLYxmsILr3HQpqjLAUkIPa5EaZiui)
 
 ## Useful free resources for Web Developers
 
