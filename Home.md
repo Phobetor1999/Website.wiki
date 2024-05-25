@@ -4,7 +4,7 @@ Welcome to our Wiki on GitHub! Here you will find detailed information on the de
 
 # Main Contents 
 * [Projects](https://github.com/Phobetor1999/Website/wiki/PROJECTS)
-* [Web TV](https://github.com/Phobetor1999/Website/wiki/WEB-TV)
+* [Web TV](https://github.com/Phobetor1999/Website/wiki/WEB_TV)
 
 
 # [Additional Resources](https://github.com/Phobetor1999/Website/wiki/ADDITIONAL_RESOURCES)
