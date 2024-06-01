@@ -16,6 +16,8 @@
         - [EPG - RAI](https://github.com/Phobetor1999/Website/wiki/RAI_EPG_JSON_STRUCTURE)
         - [EPG - MEDIASET](https://github.com/Phobetor1999/Website/wiki/MEDIASET_EPG_JSON_STRUCTURE)
         - [EPG - RAKUTEN TV](https://github.com/Phobetor1999/Website/wiki/RAKUTEN_TV_EPG_JSON_STRUCTURE)
+    - ARTIFICIAL INTELLIGENCE
+      - [NEURAL PARAMETRIC GAUSSIAN AVATARS](https://github.com/Phobetor1999/Website/wiki/NEURAL_PARAMETRIC_GAUSSIAN_AVATARS)
   - [ADDITIONAL RESOURCES](https://github.com/Phobetor1999/Website/wiki/ADDITIONAL_RESOURCES)
       - [ONLINE RESOURCES](https://github.com/Phobetor1999/Website/wiki/RES_ONLINE_RESOURCES)
       - [YOUTUBE CHANNELS](https://github.com/Phobetor1999/Website/wiki/RES_YOUTUBE_CHANNELS)
