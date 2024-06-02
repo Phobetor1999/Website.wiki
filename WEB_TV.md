@@ -52,20 +52,20 @@
 | 066. | Mediaset   | Radio 105 Tv        |        |  100%  |
 | 067. | Mediaset   | Radio 101 Tv        |        |  100%  |
 | 069. |            | Deejay TV HD        |        |        |
-| ***. | Mediaset   | Virgin Radio Tv     |        |        |
-| ***. | Mediaset   | Radio Montecarlo Tv |        |        |
-| ***. | Samsung    | Fail Army           |        |        |
-| ***. | Rakuten TV | Azione              |        |        |
-| ***. | Rakuten TV | Cinema Italiano     |        |        |
-| ***. | Rakuten TV | Commedia            |        |        |
-| ***. | Rakuten TV | Dramma              |        |        |
-| ***. | Rakuten TV | Film Top            |        |        |
-| ***. | Rakuten TV | Romance             |        |        |
-| ***. | Rakuten TV | Family              |        |        |
-| ***. | Rakuten TV | Cine Western        |        |        |
-| ***. | Rakuten TV | FilmRise Andromeda  |        |        |
-| ***. | Rakuten TV | Sci-Fi              |        |        |
-| ***. | Rakuten TV | Fantascienza        |        |        |
+| ***. | Mediaset   | Virgin Radio Tv     |        |  100%  |
+| ***. | Mediaset   | Radio Montecarlo Tv |        |  100%  |
+| ***. | Samsung    | Fail Army           |        |   80%  |
+| ***. | Rakuten TV | Azione              |        |   90%  |
+| ***. | Rakuten TV | Cinema Italiano     |        |   90%  |
+| ***. | Rakuten TV | Commedia            |        |   90%  |
+| ***. | Rakuten TV | Dramma              |        |   90%  |
+| ***. | Rakuten TV | Film Top            |        |   90%  |
+| ***. | Rakuten TV | Romance             |        |   90%  |
+| ***. | Rakuten TV | Family              |        |   90%  |
+| ***. | Rakuten TV | Cine Western        |        |   90%  |
+| ***. | Rakuten TV | FilmRise Andromeda  |        |   90%  |
+| ***. | Rakuten TV | Sci-Fi              |        |   90%  |
+| ***. | Rakuten TV | Fantascienza        |        |   90%  |
 
 # WHAT IS AN EPG?:
 Electronic programming guides (EPGs) and interactive programming guides (IPGs) are menu-based systems that provide users of television, radio and other media applications with continuously updated menus that display scheduling information for current and upcoming broadcast programming (most commonly, TV listings). Some guides also feature backward scrolling to promote their catch up content. They are commonly known as guides or TV guides.
