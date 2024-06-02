@@ -28,7 +28,7 @@
 | 035. | Mediaset   | Focus               |        |  100%  |
 | 036. | Mediaset   | RTL 102.5           |        |        |
 | 037. | Mediaset   | 37                  |        |        |
-| 038. | Discovery+ | GIALLO              |        |        |
+| 038. | Discovery+ | GIALLO              |        |   90%  |
 | 039. | Mediaset   | TOPcrime            |        |  100%  |
 | 040. | Mediaset   | Boing               |        |  100%  |
 | 041. | Discovery+ | K2                  |        |   90%  |
