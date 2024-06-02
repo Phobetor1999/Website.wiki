@@ -1,42 +1,71 @@
 # ITALIAN TV CHANNELS/RADIO:
-| #   | Group      | Channel name        | Logo   | 
-| --- | ---------- | ------------------- | ------ | 
-|  1. | Rai        | Rai 1               |        |
-|  2. |            | Rai 2               |        |
-|  3. |            | Rai 3               |        |
-|  4. | Mediaset   | Rete 4              |        |
-|  5. |            | Canale 5            |        |
-|  6. |            | Italia 1            |        |
-|  7. |            | La 7                |        |
-|  8. |            | Tv 8                |        |
-|  9. |            | Italia 2            |        |
-| 10. |            | Focus               |        |
-| 11. |            | Extra               |        |
-| 12. |            | La 5                |        |
-| 13. |            | 20                  |        |
-| 14. |            | 27                  |        |
-| 15. |            | Iris                |        |
-| 16. |            | Top Crime           |        |
-| 17. |            | Cine 34             |        |
-| 18. |            | Boing               |        |
-| 19. |            | Cartoonito          |        |
-| 20. |            | TGCom 24            |        |
-| 21. |            | Radio 101 Tv        |        |
-| 22. |            | Radio 105 Tv        |        |
-| 23. |            | Virgin Radio Tv     |        |
-| 24. |            | Radio Montecarlo Tv |        |
-| 25. | Samsung    | Fail Army           |        |
-| 26. | Rakuten TV | Azione              |        |
-| 27. |            | Cinema Italiano     |        |
-| 28. |            | Commedia            |        |
-| 29. |            | Dramma              |        |
-| 30. |            | Film Top            |        |
-| 31. |            | Romance             |        |
-| 32. |            | Family              |        |
-| 33. |            | Cine Western        |        |
-| 34. |            | FilmRise Andromeda  |        |
-| 35. |            | Sci-Fi              |        |
-| 36. |            | Fantascienza        |        |
+| LCN# | Group      | Channel name        | Logo   | Status |
+| ---- | ---------- | ------------------- | ------ | ------ | 
+| 001. | Rai        | Rai 1               |        |        |
+| 002. | Rai        | Rai 2               |        |        |
+| 003. | Rai        | Rai 3               |        |        |
+| 004. | Mediaset   | Rete 4              |        |  100%  |
+| 005. | Mediaset   | Canale 5            |        |  100%  |
+| 006. | Mediaset   | Italia 1            |        |  100%  |
+| 007. | Cairo      | La 7                |        |   90%  |
+| 008. |            | Tv 8                |        |   90%  |
+| 009. | Discovery+ | Nove                |        |   90%  |
+| 020. | Mediaset   | 20                  |        |  100%  |
+| 021. | Rai        | Rai 4               |        |        |
+| 022. | Mediaset   | Iris                |        |  100%  |
+| 023. | Rai        | Rai 5               |        |        |
+| 024. | Rai        | Rai Movie           |        |        |
+| 025. | Rai        | Rai Premium         |        |        |
+| 026. |            | Cielo               |        |        |
+| 027. | Mediaset   | 27 Twentyseven      |        |  100%  |
+| 028. |            | TV2000              |        |        |
+| 029. |            | LA7d                |        |        |
+| 030. | Mediaset   | La 5                |        |  100%  |
+| 031. | Discovery+ | Real Time           |        |   90%  |
+| 032. |            | QVC HD              |        |        |
+| 033. | Discovery+ | Food Network        |        |        |
+| 034. | Mediaset   | Cine 34             |        |  100%  |
+| 035. | Mediaset   | Focus               |        |  100%  |
+| 036. | Mediaset   | RTL 102.5           |        |        |
+| 037. | Mediaset   | 37                  |        |        |
+| 038. | Discovery+ | GIALLO              |        |        |
+| 039. | Mediaset   | TOPcrime            |        |  100%  |
+| 040. | Mediaset   | Boing               |        |  100%  |
+| 041. | Discovery+ | K2                  |        |   90%  |
+| 042. | Rai        | Rai Gulp            |        |        |
+| 043. | Rai        | Rai YoYo            |        |        |
+| 044. | Discovery+ | Frisbee             |        |        |
+| 046. | Mediaset   | Cartoonito          |        |  100%  |
+| 047. |            | Super!              |        |        |
+| 048. | Rai        | Rai News 24         |        |        |
+| 049. | Mediaset   | Italia 2            |        |  100%  |
+| 050. |            | Sky TG24            |        |        |
+| 051. | Mediaset   | TGCom 24            |        |  100%  |
+| 052. | Discovery+ | DMAX                |        |   90%  |
+| 053. |            | Casa Italia 53      |        |        |
+| 054. | Rai        | Rai Storia          |        |        |
+| 055. | Mediaset   | Extra               |        |  100%  |
+| 056. | Discovery+ | HGTV – Home&Garden  |        |        |
+| 057. | Rai        | Rai Scuola          |        |        |
+| 059. | Discovery+ | Motor Trend         |        |        |
+| 060. |            | SPORTITALIA         |        |        |
+| 066. | Mediaset   | Radio 105 Tv        |        |  100%  |
+| 067. | Mediaset   | Radio 101 Tv        |        |  100%  |
+| 069. |            | Deejay TV HD        |        |        |
+| ***. | Mediaset   | Virgin Radio Tv     |        |        |
+| ***. | Mediaset   | Radio Montecarlo Tv |        |        |
+| ***. | Samsung    | Fail Army           |        |        |
+| ***. | Rakuten TV | Azione              |        |        |
+| ***. | Rakuten TV | Cinema Italiano     |        |        |
+| ***. | Rakuten TV | Commedia            |        |        |
+| ***. | Rakuten TV | Dramma              |        |        |
+| ***. | Rakuten TV | Film Top            |        |        |
+| ***. | Rakuten TV | Romance             |        |        |
+| ***. | Rakuten TV | Family              |        |        |
+| ***. | Rakuten TV | Cine Western        |        |        |
+| ***. | Rakuten TV | FilmRise Andromeda  |        |        |
+| ***. | Rakuten TV | Sci-Fi              |        |        |
+| ***. | Rakuten TV | Fantascienza        |        |        |
 
 # WHAT IS AN EPG?:
 Electronic programming guides (EPGs) and interactive programming guides (IPGs) are menu-based systems that provide users of television, radio and other media applications with continuously updated menus that display scheduling information for current and upcoming broadcast programming (most commonly, TV listings). Some guides also feature backward scrolling to promote their catch up content. They are commonly known as guides or TV guides.
