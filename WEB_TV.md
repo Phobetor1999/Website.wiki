@@ -67,6 +67,8 @@
 | ***. | Rakuten TV | Sci-Fi              |        |   90%  |
 | ***. | Rakuten TV | Fantascienza        |        |   90%  |
 
+[Ufficial Italian LCN](Phobetor1999/Website/wwwsys/app/res/docs/LCN_Nazionali_gen_2024.pdf)
+
 # WHAT IS AN EPG?:
 Electronic programming guides (EPGs) and interactive programming guides (IPGs) are menu-based systems that provide users of television, radio and other media applications with continuously updated menus that display scheduling information for current and upcoming broadcast programming (most commonly, TV listings). Some guides also feature backward scrolling to promote their catch up content. They are commonly known as guides or TV guides.
 
@@ -74,6 +76,6 @@ Electronic programming guides (EPGs) and interactive programming guides (IPGs) a
 1. [Rai]()
 2. [Mediaset]()
 3. [Rakuten tv](https://github.com/Phobetor1999/Website/wiki/RAKUTEN_TV_EPG_JSON_STRUCTURE) Questa pagina descrive la struttura del file JSON utilizzato nel nostro progetto.)
-
+Phobetor1999/Website/wwwsys/app/res/docs/LCN_Nazionali_gen_2024.pdf
 # ELECTORNIC PROGRAM GUIDE IMPLEMENTATION:
 [EPG](https://github.com/Phobetor1999/Website/wiki/web_tv/epg/EPG_MAIN)
