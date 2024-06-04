@@ -34,7 +34,7 @@
 | 041. | Discovery+ | K2                  |        |   90%  |
 | 042. | Rai        | Rai Gulp            |        |        |
 | 043. | Rai        | Rai YoYo            |        |        |
-| 044. | Discovery+ | Frisbee             |        |        |
+| 044. | Discovery+ | Frisbee             |        |   90%  |
 | 046. | Mediaset   | Cartoonito          |        |  100%  |
 | 047. |            | Super!              |        |        |
 | 048. | Rai        | Rai News 24         |        |        |
