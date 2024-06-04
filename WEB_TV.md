@@ -1,6 +1,6 @@
 # ITALIAN TV CHANNELS/RADIO:
 | LCN# | Group      | Channel name        | Logo   | Status |
-| ---- | ---------- | ------------------- | ------ | ------ | 
+| ---- | ---------- | ------------------- | ------ | -----: | 
 | 001. | Rai        | Rai 1               |        |        |
 | 002. | Rai        | Rai 2               |        |        |
 | 003. | Rai        | Rai 3               |        |        |
