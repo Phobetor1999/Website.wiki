@@ -1,0 +1,1 @@
+[[NEURAL PARAMETRIC GAUSSIAN AVATARS]](https://simongiebenhain.github.io/NPGA/)
